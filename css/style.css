@@ -1,0 +1,167 @@
+/* Makes element sizing easier to control across the whole page. */
+* {
+    box-sizing: border-box;
+}
+
+/* Sets the base font, page background, and text color. */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+}
+
+/* Styles the top title area of the application. */
+header {
+    background-color: #23395d;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+/* Places the main action buttons in the center. */
+.control-panel {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* Gives all buttons the same appearance and pointer behavior. */
+button {
+    padding: 12px 20px;
+    border: none;
+    background-color: #23395d;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Darkens the button while the user hovers over it. */
+button:hover {
+    background-color: #1a2b47;
+}
+
+/* Displays the current total power and light status. */
+.summary {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.summary h2 {
+    margin-top: 0;
+}
+
+/* Creates a two-column grid for the room cards. */
+.rooms {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Styles each room as a separate control card. */
+.room-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 8px solid #999;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Highlights a room when its light is turned on. */
+.room-card.active {
+    background-color: #fffbe8;
+}
+
+/* Aligns the bulb symbol and room name on one row. */
+.room-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.room-header h2 {
+    margin: 0;
+}
+
+.bulb {
+    font-size: 30px;
+}
+
+/* Keeps form labels stacked and readable. */
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+/* Makes the brightness slider fill the card width. */
+input[type="range"] {
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* Styles the light color dropdown. */
+select {
+    padding: 8px;
+    margin-top: 8px;
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+/* Color classes show the selected light temperature on the card border. */
+.warm {
+    border-left-color: #f6a623;
+}
+
+.neutral {
+    border-left-color: #4a90e2;
+}
+
+.cold {
+    border-left-color: #50c9c3;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #23395d;
+    color: white;
+}
+
+/* On small screens, stack controls and cards into one column. */
+@media (max-width: 700px) {
+    .rooms {
+        grid-template-columns: 1fr;
+    }
+
+    .control-panel {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}

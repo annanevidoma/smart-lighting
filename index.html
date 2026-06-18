@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Lighting Control</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Page title and short description. -->
+    <header>
+        <h1>Smart Home Lighting Control</h1>
+        <p>Simple user interface for controlling lights in different rooms</p>
+    </header>
+
+    <main>
+        <!-- Main buttons for controlling all lights at once. -->
+        <section class="control-panel">
+            <button id="allOffBtn">Turn All Lights Off</button>
+            <button id="nightModeBtn">Night Mode</button>
+        </section>
+
+        <!-- Summary area updated by JavaScript. -->
+        <section class="summary">
+            <h2>Home Status</h2>
+            <p id="totalPower">Estimated power usage: 0 W</p>
+            <p id="statusMessage">All lights are currently off.</p>
+        </section>
+
+        <!-- Room cards contain the controls for each light. -->
+        <section class="rooms">
+
+            <!-- Living room light controls. -->
+            <div class="room-card neutral">
+                <div class="room-header">
+                    <span class="bulb">○</span>
+                    <h2>Living Room</h2>
+                </div>
+
+                <p>Light status: <strong class="status">OFF</strong></p>
+
+                <label>
+                    <input type="checkbox" class="light-switch">
+                    Turn light on
+                </label>
+
+                <label>
+                    Brightness:
+                    <input type="range" class="brightness-slider" min="0" max="100" value="0">
+                    <span class="brightness-value">0%</span>
+                </label>
+
+                <label>
+                    Light color:
+                    <select class="color-select">
+                        <option value="warm">Warm</option>
+                        <option value="neutral" selected>Neutral</option>
+                        <option value="cold">Cold</option>
+                    </select>
+                </label>
+            </div>
+
+            <!-- Bedroom light controls. -->
+            <div class="room-card neutral">
+                <div class="room-header">
+                    <span class="bulb">○</span>
+                    <h2>Bedroom</h2>
+                </div>
+
+                <p>Light status: <strong class="status">OFF</strong></p>
+
+                <label>
+                    <input type="checkbox" class="light-switch">
+                    Turn light on
+                </label>
+
+                <label>
+                    Brightness:
+                    <input type="range" class="brightness-slider" min="0" max="100" value="0">
+                    <span class="brightness-value">0%</span>
+                </label>
+
+                <label>
+                    Light color:
+                    <select class="color-select">
+                        <option value="warm">Warm</option>
+                        <option value="neutral" selected>Neutral</option>
+                        <option value="cold">Cold</option>
+                    </select>
+                </label>
+            </div>
+
+            <!-- Kitchen light controls. -->
+            <div class="room-card neutral">
+                <div class="room-header">
+                    <span class="bulb">○</span>
+                    <h2>Kitchen</h2>
+                </div>
+
+                <p>Light status: <strong class="status">OFF</strong></p>
+
+                <label>
+                    <input type="checkbox" class="light-switch">
+                    Turn light on
+                </label>
+
+                <label>
+                    Brightness:
+                    <input type="range" class="brightness-slider" min="0" max="100" value="0">
+                    <span class="brightness-value">0%</span>
+                </label>
+
+                <label>
+                    Light color:
+                    <select class="color-select">
+                        <option value="warm">Warm</option>
+                        <option value="neutral" selected>Neutral</option>
+                        <option value="cold">Cold</option>
+                    </select>
+                </label>
+            </div>
+
+            <!-- Bathroom light controls. -->
+            <div class="room-card neutral">
+                <div class="room-header">
+                    <span class="bulb">○</span>
+                    <h2>Bathroom</h2>
+                </div>
+
+                <p>Light status: <strong class="status">OFF</strong></p>
+
+                <label>
+                    <input type="checkbox" class="light-switch">
+                    Turn light on
+                </label>
+
+                <label>
+                    Brightness:
+                    <input type="range" class="brightness-slider" min="0" max="100" value="0">
+                    <span class="brightness-value">0%</span>
+                </label>
+
+                <label>
+                    Light color:
+                    <select class="color-select">
+                        <option value="warm">Warm</option>
+                        <option value="neutral" selected>Neutral</option>
+                        <option value="cold">Cold</option>
+                    </select>
+                </label>
+            </div>
+
+        </section>
+    </main>
+
+
+    <!-- Links the JavaScript file after the HTML so all elements already exist. -->
+    <script src="js/script.js"></script>
+</body>
+</html>
